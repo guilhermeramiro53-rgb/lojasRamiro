@@ -1,0 +1,79 @@
+/*Reset básico*/
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(1, 26, 26);
+    margin: 0px;
+    color: rgb(207, 120, 6);
+    line-height: 1.6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 30px;
+    background: #000000
+}
+
+header, footer{
+    background:rgb(0, 0, 0);
+    color:rgb(255, 174, 0);
+    padding: 16px;
+    text-align: center;
+}
+
+
+
+nav a {
+    color: rgb(243, 8, 8);
+    text-decoration:none;
+    margin-right: 12px;
+    padding: 4px 8px;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+    background: #ecb604c2;
+    border: 4px;
+}
+
+main{
+    max-width: 900px;
+    margin: 24px auto;
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    border: 5px solid #cccccc;
+}
+
+.video-container{
+    position: relative;
+    padding-bottom: 56.25px;
+    height: 0px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+figure img{
+    display: block;
+    margin: 0px;
+}
+
+figcaption{
+    text-align: center;
+}
+
+/*mantem o cabeçalho fixo*/
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    /*garante que fique acima do conteudo*/
+}
+
+/*mantem o rodapé fixo*/
+footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
